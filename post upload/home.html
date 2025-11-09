@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="top-bar">
+    <button id="theme-btn">Toggle Theme</button>
+    <button id="logout-btn">Logout</button>
+  </div>
+
+  <div class="container">
+    <h2>Upload Post</h2>
+    <input type="text" id="desc" placeholder="Description" />
+    <input type="file" id="file-input" />
+    <button id="upload-btn">Upload</button>
+
+    <h3>Your Posts</h3>
+    <div id="post-list"></div>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
